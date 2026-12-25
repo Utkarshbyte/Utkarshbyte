@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="588" viewBox="0 0 840 588" fill="none">
+  <rect x="0.5" y="0.5" width="839" height="587" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <path d="M1 10.5C1 5.25329 5.25329 1 10.5 1H829.5C834.747 1 839 5.25329 839 10.5V36H1V10.5Z" fill="#161B22"/>
+  <line x1="1" y1="36.5" x2="839" y2="36.5" stroke="#30363D"/>
+
+  <!-- Window controls (close, minimize, maximize) -->
+  <circle cx="22" cy="18.5" r="5.5" fill="#FF5F56"/>
+  <circle cx="40" cy="18.5" r="5.5" fill="#FFBD2E"/>
+  <circle cx="58" cy="18.5" r="5.5" fill="#27C93F"/>
+
+  <text x="420" y="22.5" text-anchor="middle" fill="#8B949E" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">utkarshbyte — zsh</text>
+
+  <!-- Terminal Body -->
+  <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+    <!-- whoami -->
+    <text x="26" y="70" fill="#8B949E">
+      <tspan fill="#F0F6FC" font-weight="600">utkarshbyte</tspan><tspan fill="#6E7681">@gh</tspan><tspan fill="#8B949E">:~$</tspan>
+      <tspan fill="#79C0FF"> whoami</tspan>
+    </text>
+    <text x="26" y="94" fill="#F0F6FC" font-weight="600">Utkarsh Manral</text>
+    <text x="26" y="114" fill="#8B949E">just a spec of stardust</text>
+
+    <!-- ls -->
+    <text x="26" y="152" fill="#8B949E">
+      <tspan fill="#F0F6FC" font-weight="600">utkarshbyte</tspan><tspan fill="#6E7681">@gh</tspan><tspan fill="#8B949E">:~$</tspan>
+      <tspan fill="#79C0FF"> ls</tspan><tspan fill="#C9D1D9"> -1 ./selected-work</tspan>
+    </text>
+
+    <!-- Projects -->
+    <text x="26" y="182" fill="#8B949E">
+      <tspan fill="#F0F6FC" font-weight="600">BriefReady/</tspan>
+      <tspan x="252" fill="#C9D1D9">Turns vague client prompts into quote-verified briefs &amp; flags gaps</tspan>
+    </text>
+
+    <text x="26" y="210" fill="#8B949E">
+      <tspan fill="#F0F6FC" font-weight="600">ImpactEngine/</tspan>
+      <tspan x="252" fill="#C9D1D9">Simulates real-time infra failure propagation on dependency graphs</tspan>
+    </text>
+
+    <text x="26" y="238" fill="#8B949E">
+      <tspan fill="#F0F6FC" font-weight="600">Kiwix-Emergency-System/</tspan>
+      <tspan x="252" fill="#C9D1D9">Offline .zim + local RAG medical guidance via zero-install web UI</tspan>
+    </text>
+
+    <text x="26" y="266" fill="#8B949E">
+      <tspan fill="#F0F6FC" font-weight="600">CampusFix/</tspan>
+      <tspan x="252" fill="#C9D1D9">Map-pinned campus issue reporting with automated urgency triage</tspan>
+    </text>
+
+    <text x="26" y="294" fill="#8B949E">
+      <tspan fill="#F0F6FC" font-weight="600">PathFinder/</tspan>
+      <tspan x="252" fill="#C9D1D9">Agentic web &amp; graph tooling built with LangGraph, TinyFish &amp; FastAPI</tspan>
+    </text>
+
+    <text x="26" y="322" fill="#8B949E">
+      <tspan fill="#F0F6FC" font-weight="600">Armour-Penetration-Sandbox/</tspan>
+      <tspan x="252" fill="#C9D1D9">3D ballistics &amp; spall simulator with FastAPI, raycasting &amp; Three.js</tspan>
+    </text>
+
+    <!-- stack -->
+    <text x="26" y="362" fill="#8B949E">
+      <tspan fill="#F0F6FC" font-weight="600">utkarshbyte</tspan><tspan fill="#6E7681">@gh</tspan><tspan fill="#8B949E">:~$</tspan>
+      <tspan fill="#79C0FF"> cat</tspan><tspan fill="#C9D1D9"> ./stack.txt</tspan>
+    </text>
+
+    <text x="26" y="390" fill="#6E7681">languages<tspan x="128" fill="#C9D1D9">Python · TypeScript · C · C++ · HTML5 · CSS · JS</tspan></text>
+    <text x="26" y="414" fill="#6E7681">ai/agents<tspan x="128" fill="#C9D1D9">LangGraph · RAG · Ollama · Machine Learning · Agentic AI · TinyFish</tspan></text>
+    <text x="26" y="438" fill="#6E7681">web/api<tspan x="128" fill="#C9D1D9">React.js · Three.js · WebGL · FastAPI · Uvicorn · Pydantic · REST APIs</tspan></text>
+    <text x="26" y="462" fill="#6E7681">data/graph<tspan x="128" fill="#C9D1D9">SQLite · MySQL · DBMS · NetworkX · OpenStreetMap</tspan></text>
+    <text x="26" y="486" fill="#6E7681">security<tspan x="128" fill="#C9D1D9">Cryptography (Fernet) · bcrypt · Penetration Testing · Kali Linux</tspan></text>
+    <text x="26" y="510" fill="#6E7681">hardware<tspan x="128" fill="#C9D1D9">ESP32 · ATMega · IoT · PCB Design · Mechatronics · Robotics</tspan></text>
+
+    <!-- prompt cursor -->
+    <text x="26" y="552" fill="#8B949E">
+      <tspan fill="#F0F6FC" font-weight="600">utkarshbyte</tspan><tspan fill="#6E7681">@gh</tspan><tspan fill="#8B949E">:~$</tspan>
+    </text>
+    <rect x="160" y="540" width="8" height="15" fill="#F0F6FC">
+      <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
